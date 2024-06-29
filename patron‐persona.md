@@ -1,3 +1,12 @@
+---
+h1 {
+  color: red;
+}
+
+p {
+  font-family: Arial, sans-serif;
+}
+---
 # PATRÓN PERSONA
 El **patrón Persona** es una técnica de ingeniería de prompts que se utiliza para personalizar las respuestas generadas por los modelos de lenguaje grande (LLMs) a un usuario o público específico.
 ## ¿Cómo funciona?
