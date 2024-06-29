@@ -1,4 +1,3 @@
-## PATRÓN PERSONA
 El **patrón Persona** es una técnica de ingeniería de prompts que se utiliza para personalizar las respuestas generadas por los modelos de lenguaje grande (LLMs) a un usuario o público específico.
 ### ¿Cómo funciona?
 1. Se le proporciona al LLM un prompt que incluye una descripción de la persona o el público objetivo.
