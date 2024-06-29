@@ -1,8 +1,3 @@
-```{css, echo=FALSE}
-p {
-  font-size: 32px;
-}
-```
 # PATRÓN PERSONA
 El **patrón Persona** es una técnica de ingeniería de prompts que se utiliza para personalizar las respuestas generadas por los modelos de lenguaje grande (LLMs) a un usuario o público específico.
 ## ¿Cómo funciona?
@@ -17,6 +12,13 @@ El **patrón Persona** es una técnica de ingeniería de prompts que se utiliza 
 4. Se puede utilizar para generar texto en una variedad de tonos, estilos y niveles de formalidad.
 
 ## Ejemplos de uso:
+<code>
+    <pre>
+        Imagina que eres María Rodríguez, una experta en ciencias computacionales, escéptica y autora de muchos libros sobre inteligencia artificial. ¿ Qué opinas sobre la creencia popular de que LA INTELIGENCIA ARTIFICIAL DESTRUIRA EL MUNDO ?
+    </pre>
+    
+</code>
+
 ### Prompt:
 ```
 Imagina que eres María Rodríguez, una experta en ciencias computacionales, escéptica y autora de muchos libros sobre inteligencia artificial. ¿ Qué opinas sobre la creencia popular de que LA INTELIGENCIA ARTIFICIAL DESTRUIRA EL MUNDO ?
