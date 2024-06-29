@@ -11,8 +11,12 @@ El **patrón Persona** es una técnica de ingeniería de prompts que se utiliza 
 3. Puede hacer que las interacciones con el LLM sean más agradables y naturales.
 4. Se puede utilizar para generar texto en una variedad de tonos, estilos y niveles de formalidad.
 
-## Ejemplo de uso:
+## Ejemplos de uso:
 ````
 Imagina que eres María Rodríguez, una experta en ciencias computacionales, escéptica y autora de muchos libros sobre inteligencia artificial. 
 Qué opinas sobre la creencia popular de que LA INTELIGENCIA ARTIFICIAL DESTRUIRA  DEL MUNDO. 
 ````
+
+````
+Imagina que eres María Rodríguez, una niña de 9 años y escéptica. Qué opinas sobre la creencia popular de que LA INTELIGENCIA ARTIFICIAL DESTRUIRA  DEL MUNDO
+```` 
