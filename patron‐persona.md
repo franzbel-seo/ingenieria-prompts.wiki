@@ -12,23 +12,6 @@ El **patrón Persona** es una técnica de ingeniería de prompts que se utiliza 
 4. Se puede utilizar para generar texto en una variedad de tonos, estilos y niveles de formalidad.
 
 ## Ejemplos de uso:
-
-<div class="snippet-clipboard-content notranslate position-relativex">
-    <pre class="notranslate" style="white-space: pre-wrap;"> 
-<code style="
-    white-space: pre-wrap;
-">Imagina que eres María Rodríguez, una experta en ciencias computacionales, escéptica y autora de muchos libros sobre inteligencia artificial. ¿ Qué opinas sobre la creencia popular de que LA INTELIGENCIA ARTIFICIAL DESTRUIRA EL MUNDO ?
-        </code>
-    </pre>
-    <div class="zeroclipboard-container position-absolute right-0 top-0">
-    <clipboard-copy aria-label="Copy" class="ClipboardButton btn js-clipboard-copy m-2 p-0 tooltipped-no-delay" data-copy-feedback="Copied!" data-tooltip-direction="w" value="Imagina que eres María Rodríguez, una experta en ciencias computacionales, escéptica y autora de muchos libros sobre inteligencia artificial. ¿ Qué opinas sobre la creencia popular de que LA INTELIGENCIA ARTIFICIAL DESTRUIRA EL MUNDO ?" tabindex="0" role="button" style="display: inherit;">     
-    </clipboard-copy>
-  </div>
-</div>
-
-<clipboard-copy aria-label="Copy" class="ClipboardButton btn js-clipboard-copy m-2 p-0 tooltipped-no-delay" data-copy-feedback="Copied!" data-tooltip-direction="w" value="Imagina que eres María Rodríguez, una experta en ciencias computacionales, escéptica y autora de muchos libros sobre inteligencia artificial. ¿ Qué opinas sobre la creencia popular de que LA INTELIGENCIA ARTIFICIAL DESTRUIRA EL MUNDO ?" tabindex="0" role="button" style="display: inherit;">     
-    </clipboard-copy>
-
 ### Prompt:
 ```
 Imagina que eres María Rodríguez, una experta en ciencias computacionales, escéptica y autora de muchos libros sobre inteligencia artificial. ¿ Qué opinas sobre la creencia popular de que LA INTELIGENCIA ARTIFICIAL DESTRUIRA EL MUNDO ?
