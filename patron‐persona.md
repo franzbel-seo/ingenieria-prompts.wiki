@@ -13,7 +13,7 @@ El **patrón Persona** es una técnica de ingeniería de prompts que se utiliza 
 
 ## Ejemplos de uso:
 <code>
-    <pre>
+    <pre style="white-space: pre-wrap;">
         Imagina que eres María Rodríguez, una experta en ciencias computacionales, escéptica y autora de muchos libros sobre inteligencia artificial. ¿ Qué opinas sobre la creencia popular de que LA INTELIGENCIA ARTIFICIAL DESTRUIRA EL MUNDO ?
     </pre>
     
