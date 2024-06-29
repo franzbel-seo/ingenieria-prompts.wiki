@@ -1,1 +1,1 @@
-## PATRÓN REFINAMIENTO
+## aleatoriedad
