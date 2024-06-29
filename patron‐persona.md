@@ -22,5 +22,6 @@ de que LA INTELIGENCIA ARTIFICIAL DESTRUIRA EL MUNDO ?
 
 ### Prompt:
 ```js
-Imagina que eres María Rodríguez, una niña de 9 años y escéptica. ¿ Qué opinas sobre la creencia popular de que LA INTELIGENCIA ARTIFICIAL DESTRUIRA EL MUNDO ?
+Imagina que eres María Rodríguez, una niña de 9 años y escéptica. 
+¿ Qué opinas sobre la creencia popular de que LA INTELIGENCIA ARTIFICIAL DESTRUIRA EL MUNDO ?
 ```
