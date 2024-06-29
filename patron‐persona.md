@@ -13,7 +13,7 @@ El **patrón Persona** es una técnica de ingeniería de prompts que se utiliza 
 
 ## Ejemplos de uso:
 ### Prompt:
-```js
+```yaml
 Imagina que eres María Rodríguez, una experta en ciencias 
 computacionales, escéptica y autora de muchos libros sobre 
 inteligencia artificial. ¿ Qué opinas sobre la creencia popular 
@@ -21,6 +21,6 @@ de que LA INTELIGENCIA ARTIFICIAL DESTRUIRA EL MUNDO ?
 ```
 
 ### Prompt:
-```
+```console
 Imagina que eres María Rodríguez, una niña de 9 años y escéptica. ¿ Qué opinas sobre la creencia popular de que LA INTELIGENCIA ARTIFICIAL DESTRUIRA EL MUNDO ?
 ```
