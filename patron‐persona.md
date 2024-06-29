@@ -31,5 +31,5 @@ Imagina que eres María Rodríguez, una niña de 9 años y escéptica. ¿ Qué o
 ``` 
 
 <pre>
-lorem ipsum
+lorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsumlorem ipsum
 </pre>
