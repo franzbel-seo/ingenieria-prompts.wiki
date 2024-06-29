@@ -14,10 +14,17 @@ El **patrón Persona** es una técnica de ingeniería de prompts que se utiliza 
 ## Ejemplos de uso:
 ### PROMPT:
 ```
-Imagina que eres María Rodríguez, una experta en ciencias computacionales, escéptica y autora de muchos libros sobre inteligencia artificial. 
-¿ Qué opinas sobre la creencia popular de que LA INTELIGENCIA ARTIFICIAL DESTRUIRA EL MUNDO ?
+Imagina que eres María Rodríguez, una experta en ciencias computacionales, escéptica y autora de muchos libros sobre inteligencia artificial. ¿ Qué opinas sobre la creencia popular de que LA INTELIGENCIA ARTIFICIAL DESTRUIRA EL MUNDO ?
 ```
+
 ### PROMPT:
-<code>
+```
 Imagina que eres María Rodríguez, una niña de 9 años y escéptica. ¿ Qué opinas sobre la creencia popular de que LA INTELIGENCIA ARTIFICIAL DESTRUIRA EL MUNDO ?
-</code>
+
+```
+<style>
+  code {
+    white-space : pre-wrap !important;
+    word-break: break-word;
+  }
+</style>
