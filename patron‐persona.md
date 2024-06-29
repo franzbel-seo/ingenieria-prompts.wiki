@@ -24,8 +24,11 @@ Imagina que eres María Rodríguez, una niña de 9 años y escéptica. ¿ Qué o
 ```
 | WARNING: |
 | :--- |
-| 
-```
-Incorrect or incomplete mental models often still seem sufficient because they can occasionally lead to accidental right answers. But in the long run it's harder to accurately analyze and predict outcomes if your thinking isn't particularly aligned with how the JS engine works. 
-```
-|
+| Incorrect or incomplete mental models often still seem sufficient because they can occasionally lead to accidental right answers. But in the long run it's harder to accurately analyze and predict outcomes if your thinking isn't particularly aligned with how the JS engine works. |
+# Cuadro de copiar y pegar
+
+**Para copiar:** Selecciona el texto dentro del cuadro y presiona Ctrl+C (o Cmd+C en Mac).
+
+<pre>
+Texto que se puede copiar y pegarTexto que se puede copiar y pegarTexto que se puede copiar y pegar
+</pre>
