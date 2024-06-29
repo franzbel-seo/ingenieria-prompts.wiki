@@ -14,7 +14,7 @@ El **patrón Persona** es una técnica de ingeniería de prompts que se utiliza 
 ## Ejemplos de uso:
 
 <div class="snippet-clipboard-content notranslate position-relative overflow-auto">
-    <pre class="notranslate">
+    <pre class="notranslate" style="white-space: pre-wrap;"> 
         <code>Imagina que eres María Rodríguez, una experta en ciencias computacionales, escéptica y autora de muchos libros sobre inteligencia artificial. ¿ Qué opinas sobre la creencia popular de que LA INTELIGENCIA ARTIFICIAL DESTRUIRA EL MUNDO ?
         </code>
     </pre>
