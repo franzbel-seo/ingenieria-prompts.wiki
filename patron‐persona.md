@@ -31,5 +31,5 @@ Imagina que eres María Rodríguez, una niña de 9 años y escéptica. ¿ Qué o
 **Para copiar:** Selecciona el texto dentro del cuadro y presiona Ctrl+C (o Cmd+C en Mac).
 
 <pre>
-Texto que se puede copiar y pegarTexto que se puede copiar y pegarTexto que se puede copiar y pegar
+Texto que se puede copiar y pegarTexto que se puede copiar y pegarTexto que se puede copiar y pegar Texto que se puede copiar y pegarTexto que se puede copiar y pegarTexto que se puede copiar y pegar
 </pre>
