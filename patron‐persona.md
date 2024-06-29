@@ -13,7 +13,7 @@ El **patrón Persona** es una técnica de ingeniería de prompts que se utiliza 
 
 ## Ejemplos de uso:
 
-<div class="snippet-clipboard-content notranslate position-relative overflow-auto">
+<div class="snippet-clipboard-content notranslate position-relativex">
     <pre class="notranslate" style="white-space: pre-wrap;"> 
         <code style="
     white-space: pre-wrap;
