@@ -36,7 +36,7 @@ Texto que se puede copiar y pegarTexto que se puede copiar y pegarTexto que se p
 
 <style>
     .snippet-clipboard-content code{
-        white-space: pre-wrap;
+        white-space: pre-wrap!important;
         word-break: break-all;
     }
 </style>
