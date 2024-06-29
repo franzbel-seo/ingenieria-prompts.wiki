@@ -29,3 +29,6 @@ Imagina que eres María Rodríguez, una niña de 9 años y escéptica. ¿ Qué o
 |:---|
 |Imagina que eres María Rodríguez, una niña de 9 años y escéptica. ¿ Qué opinas sobre la creencia popular de que LA INTELIGENCIA ARTIFICIAL DESTRUIRA EL MUNDO ?|
 ``` 
+<code>
+lorem ipsum
+</code>
