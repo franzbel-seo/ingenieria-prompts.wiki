@@ -1,3 +1,9 @@
+<style>
+    .snippet-clipboard-content pre>code{
+        white-space: pre-wrap!important;
+        word-break: break-all;
+    }
+</style>
 # PATRÓN PERSONA
 El **patrón Persona** es una técnica de ingeniería de prompts que se utiliza para personalizar las respuestas generadas por los modelos de lenguaje grande (LLMs) a un usuario o público específico.
 ## ¿Cómo funciona?
@@ -34,9 +40,3 @@ Imagina que eres María Rodríguez, una niña de 9 años y escéptica. ¿ Qué o
 Texto que se puede copiar y pegarTexto que se puede copiar y pegarTexto que se puede copiar y pegar Texto que se puede copiar y pegarTexto que se puede copiar y pegarTexto que se puede copiar y pegar
 </pre>
 
-<style>
-    .snippet-clipboard-content code{
-        white-space: pre-wrap!important;
-        word-break: break-all;
-    }
-</style>
