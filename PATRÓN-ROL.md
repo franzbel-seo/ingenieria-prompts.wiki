@@ -45,7 +45,7 @@ Imagina que eres El PAPA Francisco. Qué opinas sobre la creencia popular de que
 |Eres un profesor de historia que explica la Revolución Francesa a sus alumnos. Utiliza ejemplos y analogías para que los estudiantes puedan comprender mejor el evento.|
 |Eres un científico que explica el proceso de fotosíntesis a un público de niños. Utiliza un lenguaje sencillo y ejemplos cotidianos para que los niños puedan entender el concepto|
 
-## SINTAXIS
+## Sintaxis
 \[ERES UN...
 \] 
 \[IMAGINA QUE ERES...
