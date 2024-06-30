@@ -5,3 +5,4 @@
 * [Patrón De Refinamiento De Preguntas](PATRÓN-DE-REFINAMIENTO-DE-PREGUNTAS)
 * [Patrón Verificador Cognitivo](PATRON-VERIFICADOR-COGNITIVO)
 * [Patrón Audiencia Objetivo](PATRON-AUDIENCIA-OBJETIVO)
+* [Patrón de interacción invertida](PATRON-DE-INTERACCION-INVERTIDA)
