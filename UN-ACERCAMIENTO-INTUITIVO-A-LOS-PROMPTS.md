@@ -22,4 +22,6 @@ Cuéntame la historia de alguna Universidad Católica
 ```javascript
 Cuéntame la historia de la Universidad Católica Boliviana Cochabamba
 ```
+## PATRONES DE PROMPT
+Un patrón de *prompt* se refiere a un formato o estructura predefinida que se utiliza para formular preguntas o instrucciones al modelo, con el fin de obtener respuestas más precisas y coherentes. Estos patrones pueden ayudar y guiar al modelo para que genere respuestas que estén alineadas con las expectativas del usuario.
 
