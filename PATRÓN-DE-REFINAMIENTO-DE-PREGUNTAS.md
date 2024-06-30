@@ -34,6 +34,7 @@ A partir de ahora, cuando haga una pregunta, sugiere una mejor versión de mi pr
 ## Gemini
 Gemini tiene algunas dificultades para recordar las reglas. Podemos modificar los ejemplos para incorporar la regla en cada pregunta que le hagamos a Gemini. 
 
+### Prompt:
 ```javascript
 ¿Cuáles son los beneficios de la inteligencia artificial?. Sugiere una mejor versión de mi pregunta y consúltame si quiero usar la versión que tu proporcionas. 
 ```
