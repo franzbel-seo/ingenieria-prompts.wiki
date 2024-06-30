@@ -11,7 +11,7 @@ Esta técnica se basa en la idea de que, a menudo, las preguntas que hacemos a l
 
 4. **Evaluación y refinamiento adicional**: Se evalúa la respuesta del LLM a la pregunta refinada y se realizan ajustes o modificaciones adicionales según sea necesario. El objetivo es obtener una respuesta que sea lo más precisa, relevante y útil posible.
 
-## Beneficios del patrón Persona
+## Beneficios del patrón
 1. **Mayor precisión y relevancia**: Permite obtener respuestas más precisas, relevantes y coherentes con las expectativas del usuario.
 
 2. **Mayor comprensión del problema**: Facilita una mejor comprensión del problema o situación que se está investigando, ya que el proceso de refinamiento de la pregunta obliga a pensar con más detalle sobre lo que se quiere saber.
@@ -20,33 +20,41 @@ Esta técnica se basa en la idea de que, a menudo, las preguntas que hacemos a l
 
 4. **Mayor creatividad**: Estimula la generación de preguntas más creativas e interesantes, lo que puede conducir a nuevas ideas y descubrimientos.
 
-Este patrón tiene una limitación. La calidad de la pregunta refinada depende en gran medida del conocimiento y la comprensión del usuario del tema en cuestión. Un usuario que no tenga suficiente conocimiento del tema puede tener dificultades para formular una pregunta que sea lo suficientemente específica y relevante. Es por esta razon que le vamos a encargar esta tarea al mismo LLM
+Este patrón tiene una limitación. La calidad de la pregunta refinada depende en gran medida del conocimiento y la comprensión del usuario del tema en cuestión. Un usuario que no tenga suficiente conocimiento del tema puede tener dificultades para formular una pregunta que sea lo suficientemente específica y relevante. Es por esta razon que le vamos a encargar la tarea de refinamiento al mismo ChatGPT o Gemini. 😁
 ## Ejemplos de uso:
-### Prompt:
+### Prompt inicial (ChatGPT):
 ```javascript
 A partir de ahora, cuando haga una pregunta, sugiere una mejor versión de mi pregunta y consúltame si quiero usar la versión que tu proporcionas. 
 ```
 
 ### Prompt:
 ```javascript
-¿ Debería estudiar en el MIT ?
+¿Cuáles son los beneficios de la inteligencia artificial?
+```
+Gemini tiene algunas dificultades para recordar las reglas. Podemos modificar el prompt del primer ejemplo para incorporar en cada pregunta que le hagamos a Gemini
+
+```javascript
+¿Cuáles son los beneficios de la inteligencia artificial?. Sugiere una mejor versión de mi pregunta y consúltame si quiero usar la versión que tu proporcionas. 
 ```
 
 ## Prueba los siguientes prompts
-||
+|Preguntas|
 |---|
-||
-||
+|¿Qué sucedió durante la Revolución Francesa?|
+|¿Cómo funciona el sistema digestivo?|
+|¿Cuál es el mejor lenguaje de programación?|
 
-||
+|Tareas|
 |---|
-||
-||
+|Mi computadora está funcionando muy lento|
+|Tengo que organizar una fiesta de cumpleaños para mi hijo|
 
-## Sintaxis
-\[ERES UN...
-\] 
-\[IMAGINA QUE ERES...
-\]
+## Sintaxis ChatGPT
+A partir de ahora, cuando haga una pregunta, sugiere una mejor versión de mi pregunta y consúltame si quiero usar la versión que tu proporcionas. 
+ 
 
-REALIZAR UNA TAREA
+PROMPT
+
+## Sintaxis Gemini
+PROMPT. Sugiere una mejor versión de mi pregunta y consúltame si quiero usar la versión que tu proporcionas. 
+ 
