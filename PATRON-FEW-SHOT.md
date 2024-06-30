@@ -1,4 +1,4 @@
-> Le vamos a dar al modelo unos ejemplos de como deberia procesar la respuesta
+> Le vamos a dar al modelo unos ejemplos de como debería procesar la respuesta
 
 ## Few-shot prompting
 Es una técnica en la cual se le da al modelo de lenguaje unos pocos ejemplos (normalmente entre uno y cinco) de entradas y sus correspondientes salidas para guiar la generación de respuestas. Estos ejemplos ayudan al modelo a comprender mejor el formato y el contexto deseado para la respuesta, mejorando así la relevancia y precisión del texto generado.
