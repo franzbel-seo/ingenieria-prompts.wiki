@@ -6,3 +6,4 @@
 * [Patrón Verificador Cognitivo](PATRON-VERIFICADOR-COGNITIVO)
 * [Patrón Audiencia Objetivo](PATRON-AUDIENCIA-OBJETIVO)
 * [Patrón de interacción invertida](PATRON-DE-INTERACCION-INVERTIDA)
+* [Patrón FEW-SHOT](PATRON-FEW-SHOT)
