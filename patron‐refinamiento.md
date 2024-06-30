@@ -50,17 +50,11 @@ Gemini tiene algunas dificultades para recordar las reglas. Podemos modificar el
 |Tengo que organizar una fiesta de cumpleaños para mi hijo.|
 
 ## Sintaxis ChatGPT
-\[ERES UN...
-\] 
-\[IMAGINA QUE ERES...
-\]
+A partir de ahora, cuando haga una pregunta, sugiere una mejor versión de mi pregunta y consúltame si quiero usar la versión que tu proporcionas. 
+ 
 
-REALIZAR UNA TAREA
+PROMPT
 
 ## Sintaxis Gemini
-\[ERES UN...
-\] 
-\[IMAGINA QUE ERES...
-\]
-
-REALIZAR UNA TAREA
+PROMPT. Sugiere una mejor versión de mi pregunta y consúltame si quiero usar la versión que tu proporcionas. 
+ 
