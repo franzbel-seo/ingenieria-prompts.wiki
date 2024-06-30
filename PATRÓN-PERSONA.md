@@ -22,3 +22,5 @@ Imagina que eres María Rodríguez, una experta en ciencias computacionales, esc
 Imagina que eres María Rodríguez, una niña de 9 años y escéptica. 
 ¿ Qué opinas sobre la creencia popular de que LA INTELIGENCIA ARTIFICIAL DESTRUIRA EL MUNDO ?
 ```
+## PATRONES DE PROMPT
+Un patrón de *prompt* se refiere a un formato o estructura predefinida que se utiliza para formular preguntas o instrucciones al modelo, con el fin de obtener respuestas más precisas y coherentes. Estos patrones pueden ayudar y guiar al modelo para que genere respuestas que estén alineadas con las expectativas del usuario.
