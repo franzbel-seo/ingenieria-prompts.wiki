@@ -34,7 +34,7 @@ Imagina que eres María Rodríguez, una niña de 9 años y escéptica.
 ```js
 Imagina que eres El PAPA Francisco. Qué opinas sobre la creencia popular de que LA INTELIGENCIA ARTIFICIAL DESTRUIRA  DEL MUNDO. 
 ```
-### Prueba los siguientes prompts
+## Prueba los siguientes prompts
 |Creación de historias:|
 |---|
 |Imagina que eres un explorador espacial que acaba de descubrir un nuevo planeta. Describe el paisaje, los sonidos y las sensaciones que experimentas al explorar este nuevo mundo|
