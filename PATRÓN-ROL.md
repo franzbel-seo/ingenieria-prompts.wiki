@@ -46,5 +46,9 @@ Imagina que eres El PAPA Francisco. Qué opinas sobre la creencia popular de que
 |Eres un científico que explica el proceso de fotosíntesis a un público de niños. Utiliza un lenguaje sencillo y ejemplos cotidianos para que los niños puedan entender el concepto|
 
 ## SINTAXIS
-[ERES UN...] [IMAGINA QUE ERES...]
+\[ERES UN...
+\] 
+\[IMAGINA QUE ERES...
+\]
+
 REALIZAR UNA TAREA
