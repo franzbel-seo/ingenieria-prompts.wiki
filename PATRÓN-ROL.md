@@ -1,5 +1,5 @@
->Si tienes una duda sobre los impuestos, acudirías a tu contador.
-
+>Le vamos a pedir al modelo que asuma un rol y se lo tome en serio.
+## Persona Pattern
 El **Patrón de rol**, también conocido como patrón de personalidad, se utiliza para definir claramente el papel o rol que el modelo de lenguaje, como ChatGPT o Gemini, debe asumir durante una interacción.  Esto ayuda a guiar las respuestas del modelo para que sean más apropiadas y útiles según el contexto del usuario. 
 
 

@@ -1,3 +1,6 @@
+> Le vamos a pedir al modelo que nos alerte sobre los problemas que encuentre en nuestro prompt y que nos sugiera una solución.
+## Question Refinement Pattern
+
 El patrón de refinamiento de preguntas, también conocido como patrón de mejora de preguntas, es una técnica de ingeniería de prompts que consiste en refinar y mejorar una pregunta inicial para obtener una respuesta más precisa, relevante y útil de un modelo de lenguaje grande (LLM).
 
 Esta técnica se basa en la idea de que, a menudo, las preguntas que hacemos a los LLM no son lo suficientemente específicas o claras, lo que puede llevar a respuestas imprecisas o irrelevantes. Al refinar la pregunta, podemos proporcionar al LLM la información y el contexto necesarios para generar una respuesta más satisfactoria.
