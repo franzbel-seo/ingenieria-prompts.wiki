@@ -42,12 +42,12 @@ Gemini tiene algunas dificultades para recordar las reglas. Podemos modificar el
 |---|
 |¿Qué sucedió durante la Revolución Francesa?|
 |¿Cómo funciona el sistema digestivo?|
-|¿Cuál es el mejor lenguaje de programación?|
+|¿Cuál es el mejor lenguaje de programación?                                     |
 
 |Tareas|
 |---|
 |Mi computadora está funcionando muy lento|
-|Tengo que organizar una fiesta de cumpleaños para mi hijo|
+|Tengo que organizar una fiesta de cumpleaños para mi hijo                         |
 
 ## Sintaxis ChatGPT
 A partir de ahora, cuando haga una pregunta, sugiere una mejor versión de mi pregunta y consúltame si quiero usar la versión que tu proporcionas. 
