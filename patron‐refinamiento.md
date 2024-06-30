@@ -11,7 +11,7 @@ Esta técnica se basa en la idea de que, a menudo, las preguntas que hacemos a l
 
 4. **Evaluación y refinamiento adicional**: Se evalúa la respuesta del LLM a la pregunta refinada y se realizan ajustes o modificaciones adicionales según sea necesario. El objetivo es obtener una respuesta que sea lo más precisa, relevante y útil posible.
 
-## Beneficios del patrón Persona
+## Beneficios del patrón
 1. **Mayor precisión y relevancia**: Permite obtener respuestas más precisas, relevantes y coherentes con las expectativas del usuario.
 
 2. **Mayor comprensión del problema**: Facilita una mejor comprensión del problema o situación que se está investigando, ya que el proceso de refinamiento de la pregunta obliga a pensar con más detalle sobre lo que se quiere saber.
