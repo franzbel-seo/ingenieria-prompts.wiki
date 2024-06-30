@@ -31,6 +31,7 @@ A partir de ahora, cuando haga una pregunta, sugiere una mejor versión de mi pr
 ```javascript
 ¿Cuáles son los beneficios de la inteligencia artificial?
 ```
+## Gemini
 Gemini tiene algunas dificultades para recordar las reglas. Podemos modificar el prompt del primer ejemplo para incorporar en cada pregunta que le hagamos a Gemini
 
 ```javascript
@@ -45,13 +46,12 @@ Gemini tiene algunas dificultades para recordar las reglas. Podemos modificar el
 |¿Cuál es el mejor lenguaje de programación?|
 
 |Tareas|
-|:---|
+|---|
 |Mi computadora está funcionando muy lento|
 |Tengo que organizar una fiesta de cumpleaños para mi hijo|
 
 ## Sintaxis ChatGPT
 A partir de ahora, cuando haga una pregunta, sugiere una mejor versión de mi pregunta y consúltame si quiero usar la versión que tu proporcionas. 
- 
 
 PROMPT
 
