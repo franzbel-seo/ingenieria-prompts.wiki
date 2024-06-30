@@ -15,11 +15,11 @@ Pin Pon es un científico
 ### SER ESPECÍFICOS
 ### Prompt:
 ```javascript
-Cuéntame la historia de la  Universidad Católica 
+Cuéntame la historia de alguna Universidad Católica 
 ```
 
 ### Prompt:
 ```javascript
-Pin Pon es un científico 
+Cuéntame la historia de la Universidad Católica Boliviana Cochabamba
 ```
 
