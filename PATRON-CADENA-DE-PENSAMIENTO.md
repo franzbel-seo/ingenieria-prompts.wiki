@@ -35,6 +35,15 @@ Respuesta: 1 hora
 Pregunta: ¿Cuánto tardará en secarse una línea de 10 metros pintada en el asfalto?
 Respuesta:
 ```
+### Con cadena de pensamiento de ChatGPT
+#### Prompt:
+```javascript
+Resuelve el siguiente enigma lógico usando 'Chain-of-thought prompting':
+
+Enigma: Tres amigos compran un pastel por $15. Cada uno da $5 al encargado, quien pasa el dinero al dueño. El dueño dice que el pastel cuesta $10 y envía $5 de vuelta con el encargado. El encargado no sabe cómo dividir los $5 y da $1 a cada amigo, quedándose con $2. Ahora, cada amigo ha pagado $4, lo que suma $12. Con los $2 del encargado, eso suma $14. ¿Dónde está el dólar faltante?
+
+Desglosa el enigma en pasos intermedios y proporciona razonamientos detallados para cada paso
+```
 
 
 ## Sintaxis
