@@ -45,10 +45,6 @@ Esta técnica se basa en la idea de que, a menudo, las preguntas que hacemos a l
 
 4. **Mayor creatividad**: Estimula la generación de preguntas más creativas e interesantes, lo que puede conducir a nuevas ideas y descubrimientos.
 
-
-
-
-Este patrón tiene una limitación. La calidad de la pregunta refinada depende en gran medida del conocimiento y la comprensión del usuario del tema en cuestión. Un usuario que no tenga suficiente conocimiento del tema puede tener dificultades para formular una pregunta que sea lo suficientemente específica y relevante. Es por esta razon que le vamos a encargar la tarea de refinamiento al mismo ChatGPT o Gemini. 😁
 ## Ejemplos de uso:
 ### Prompt inicial (ChatGPT):
 ```javascript
