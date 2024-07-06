@@ -12,3 +12,4 @@
 * [Patrón plantilla](PATRON-PLANTILLA)
 * [Patrón de creación de metalenguaje](PATRON-DE-CREACION-DE-METALENGUAJE)
 * [Patrón de enfoques alternativos](PATRON-DE-ENFOQUES-ALTERNATIVOS)
+* [Patrón de verificación de hechos](PATRON-DE-VERIFICACION-DE-HECHOS)
