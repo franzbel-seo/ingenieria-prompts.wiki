@@ -6,13 +6,35 @@ El patrón de refinamiento de preguntas, también conocido como patrón de mejor
 Esta técnica se basa en la idea de que, a menudo, las preguntas que hacemos a los LLM no son lo suficientemente específicas o claras, lo que puede llevar a respuestas imprecisas o irrelevantes. Al refinar la pregunta, podemos proporcionar al LLM la información y el contexto necesarios para generar una respuesta más satisfactoria.
 
 ## ¿Cómo funciona?
-1. **Análisis de la pregunta inicial**: Se analiza la pregunta inicial para identificar sus fortalezas y debilidades. Esto implica considerar aspectos como la claridad, la especificidad, la relevancia y la estructura de la pregunta.
+1. **Recepción del Prompt Inicial:**
 
-2. **Identificación de áreas de mejora**: Se identifican las áreas de la pregunta que se pueden mejorar para obtener una respuesta más precisa y útil. Esto puede incluir la adición de información contextual, la reformulación de la pregunta para que sea más específica o la división de la pregunta en subpreguntas más pequeñas y manejables.
+   * El usuario proporciona un prompt o pregunta inicial que puede ser ambigua, incompleta o demasiado general.
+   * Ejemplo: "¿Cuál es la mejor manera de mejorar la salud?"
 
-3. **Redacción de la pregunta refinada**: Se redacta una nueva versión de la pregunta que incorpore las mejoras identificadas en el paso anterior. La pregunta refinada debe ser clara, concisa, específica y relevante para el objetivo de la consulta.
+2. **Análisis del Prompt Inicial:**
+   * Se analiza el prompt para identificar posibles ambigüedades, falta de contexto o información específica que podría llevar a respuestas inexactas o irrelevantes.
+   * En el ejemplo, la pregunta es demasiado general y puede tener muchas interpretaciones (mejorar la salud física, mental, a través de dieta, ejercicio, etc.).
 
-4. **Evaluación y refinamiento adicional**: Se evalúa la respuesta del LLM a la pregunta refinada y se realizan ajustes o modificaciones adicionales según sea necesario. El objetivo es obtener una respuesta que sea lo más precisa, relevante y útil posible.
+3. **Generación de Preguntas Clarificadoras:**
+   * Se generan preguntas clarificadoras para obtener información adicional del usuario que pueda ayudar a refinar el prompt.
+   * Ejemplo: "¿Podrías especificar si te refieres a la salud física o mental?", "¿Estás interesado en consejos sobre dieta, ejercicio, o ambos?", "¿Tienes alguna condición médica específica?"
+
+4. **Interacción con el Usuario para Refinar el Prompt:**
+   * Se presenta al usuario una o más de las preguntas clarificadoras para obtener la información adicional necesaria.
+   * Ejemplo:
+     * Sistema: "¿Podrías especificar si te refieres a la salud física o mental?"
+     * Usuario: "Me refiero a mejorar la salud física."
+
+5. **Construcción del Prompt Refinado:**
+   * Con la información adicional proporcionada por el usuario, se construye un prompt más específico y detallado.
+   * Ejemplo refinado: "¿Cuál es la mejor manera de mejorar la salud física a través del ejercicio?"
+
+6. **Generación de la Respuesta con el Prompt Refinado:**
+   * Se utiliza el prompt refinado para generar una respuesta más precisa y relevante del modelo de lenguaje.
+   * Ejemplo: "Para mejorar la salud física a través del ejercicio, se recomienda una combinación de ejercicios aeróbicos como correr o nadar, y ejercicios de fuerza como levantamiento de pesas. Es importante comenzar gradualmente y aumentar la intensidad con el tiempo."
+
+7. **Presentación de la Respuesta Final:**
+   * La respuesta generada se presenta al usuario, habiendo aumentado significativamente las probabilidades de que sea precisa y útil gracias al refinamiento del prompt.
 
 ## Beneficios del patrón
 1. **Mayor precisión y relevancia**: Permite obtener respuestas más precisas, relevantes y coherentes con las expectativas del usuario.
@@ -23,7 +45,6 @@ Esta técnica se basa en la idea de que, a menudo, las preguntas que hacemos a l
 
 4. **Mayor creatividad**: Estimula la generación de preguntas más creativas e interesantes, lo que puede conducir a nuevas ideas y descubrimientos.
 
-Este patrón tiene una limitación. La calidad de la pregunta refinada depende en gran medida del conocimiento y la comprensión del usuario del tema en cuestión. Un usuario que no tenga suficiente conocimiento del tema puede tener dificultades para formular una pregunta que sea lo suficientemente específica y relevante. Es por esta razon que le vamos a encargar la tarea de refinamiento al mismo ChatGPT o Gemini. 😁
 ## Ejemplos de uso:
 ### Prompt inicial (ChatGPT):
 ```javascript
