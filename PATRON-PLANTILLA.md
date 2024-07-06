@@ -125,13 +125,13 @@ Finlandia esta transformando la arquitectura de sus escuelas.
 
 ### Prompt:
 ```javascript
-Crea 10 preguntas usando el contenido de: https://chatgpt.com/c/03fb873c-2418-4179-8980-335d9e911522
+Crea 10 preguntas usando el contenido de: https://platform.openai.com/docs/guides/prompt-engineering
 
 ```
 ##### NOTA: 
 **Fuente**
 
-https://chatgpt.com/c/03fb873c-2418-4179-8980-335d9e911522
+https://platform.openai.com/docs/guides/prompt-engineering
 
 **Tema**
 Prompt engineering
