@@ -11,3 +11,4 @@
 * [Patrón de juego](PATRON-DE-JUEGO)
 * [Patrón plantilla](PATRON-PLANTILLA)
 * [Patrón de creación de metalenguaje](PATRON-DE-CREACION-DE-METALENGUAJE)
+* [Patrón de enfoques alternativos](PATRON-DE-ENFOQUES-ALTERNATIVOS)
