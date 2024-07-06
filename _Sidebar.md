@@ -8,3 +8,4 @@
 * [Patrón de interacción invertida](PATRON-DE-INTERACCION-INVERTIDA)
 * [Patrón FEW-SHOT](PATRON-FEW-SHOT)
 * [Cadena de pensamiento](PATRON-CADENA-DE-PENSAMIENTO)
+* [Patrón de juego](PATRON-DE-JUEGO)
