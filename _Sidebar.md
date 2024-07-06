@@ -10,3 +10,4 @@
 * [Cadena de pensamiento](PATRON-CADENA-DE-PENSAMIENTO)
 * [Patrón de juego](PATRON-DE-JUEGO)
 * [Patrón plantilla](PATRON-PLANTILLA)
+* [Patrón de creación de metalenguaje](PATRON-DE-CREACION-DE-METALENGUAJE)
