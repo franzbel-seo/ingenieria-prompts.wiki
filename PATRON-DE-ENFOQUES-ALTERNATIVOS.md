@@ -36,3 +36,11 @@ Cómo mejorar la educación en zonas rurales.
 
 ## Sintaxis
 
+Si existen varias alternativas para abordar una tarea o problema, 
+
+Lista los mejores enfoques alternativos. 
+
+Compara las ventajas y desventajas de cada alternativa 
+
+Pregúntame  cual quiero usar.
+
