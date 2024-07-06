@@ -1,4 +1,4 @@
-> Le vamos a enseñar al modelo un nuevo lenguaje,
+> Le vamos a enseñar al modelo un nuevo lenguaje.
 
 ## Meta Language Creation Pattern
 El Meta Language Creation Pattern es una técnica avanzada en la ingeniería de prompts que implica crear un lenguaje o sistema de símbolos específico para comunicarse con el modelo de lenguaje de manera más eficiente y precisa.
@@ -36,18 +36,9 @@ Para describir el destino y el número de días que permaneceré en ese destino 
 Cuando diga "La Paz, 3", significa que el destino es La Paz y el número de días que permaneceré es 3.
 
 ```
-#### Prompt:
-```javascript
-
-```
-
-#### Prompt:
-```javascript
-
-```
-#### Prompt:
-```javascript
-
-```
 
 ## Sintaxis
+
+TAREA
+
+DEFINICIÓN DE SÍMBOLOS
