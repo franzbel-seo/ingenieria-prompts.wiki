@@ -25,5 +25,7 @@ Dame la primera pregunta
 ```
 ## Sintaxis
 ESTBLECEMOS EL OBJETIVO DEL JUEGO
+
 REGLAS
+
 DAME LA PRIMERA PREGUNTA
