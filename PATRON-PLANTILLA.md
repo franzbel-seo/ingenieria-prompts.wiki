@@ -115,5 +115,28 @@ En la mayor parte de esas obras se está aplicando el concepto del diseño abier
 "Aparentemente, la tendencia de la apertura en los ambientes educativos se está convirtiendo en la favorita".
 
 ```
+##### NOTA: 
+**Fuente**
+https://www.bbc.com/mundo/noticias-41232085
+
+**Tema**
+
+Finlandia esta transformando la arquitectura de sus escuelas.
+
+### Prompt:
+```javascript
+Crea 10 preguntas usando el contenido de: https://chatgpt.com/c/03fb873c-2418-4179-8980-335d9e911522
+
+```
+##### NOTA: 
+**Fuente**
+
+https://chatgpt.com/c/03fb873c-2418-4179-8980-335d9e911522
+
+**Tema**
+Prompt engineering
 
 ## Sintaxis
+PLANTILLA Y TAREA
+
+DATOS
